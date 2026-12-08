@@ -1,0 +1,5 @@
+*.[pP][dD][fF]
+/.venv/
+__pycache__/
+/data/cache/
+/data/Galaxy10_DECals.h5
