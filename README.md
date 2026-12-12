@@ -87,6 +87,20 @@ Compare the printed SHA-256 to the value below. If it differs, download the file
 19aefc477c41bb7f77ff07599a6b82a038dc042f889a111b0d4d98bb755c1571
 ```
 
+If Zenodo is slow, the University of Toronto copy has the same SHA-256. On Linux or macOS, the following command can resume a partial download. [astroNN dataset documentation](https://astronn.readthedocs.io/en/stable/galaxy10.html#download-galaxy10-decals)
+
+```sh
+mkdir -p data
+curl --fail --location --retry 3 --continue-at - --output data/Galaxy10_DECals.h5 'https://www.astro.utoronto.ca/~hleung/shared/Galaxy10/Galaxy10_DECals.h5'
+```
+
+On Linux with `aria2c` installed, you can also download or resume the same file using multiple connections. Run the SHA-256 check above after either command completes.
+
+```sh
+mkdir -p data
+aria2c --continue=true --max-connection-per-server=8 --split=8 --dir=data --out=Galaxy10_DECals.h5 'https://www.astro.utoronto.ca/~hleung/shared/Galaxy10/Galaxy10_DECals.h5'
+```
+
 ## 4. Select the kernel and run all cells
 
 Register the virtual environment as a kernel and launch JupyterLab from the repository root.
