@@ -3,3 +3,5 @@
 __pycache__/
 /data/cache/
 /data/Galaxy10_DECals.h5
+/beamer/
+/retrained/
