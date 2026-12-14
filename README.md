@@ -22,7 +22,7 @@ Use the virtual environment's Python directly. If your Python installation has n
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
-.\.venv\Scripts\python.exe -m pip install numpy==1.26.4 h5py==3.11.0 pandas==2.2.2 matplotlib==3.9.1 jupyterlab==4.0.11 ipykernel==6.28.0
+.\.venv\Scripts\python.exe -m pip install numpy==1.26.4 h5py==3.11.0 pandas==2.2.2 matplotlib==3.9.1.post1 jupyterlab==4.0.11 ipykernel==6.28.0
 ```
 
 Choose one PyTorch build. The CPU build runs the entire notebook and displays the archived evaluation. For an NVIDIA GPU with a CUDA 12.6-compatible driver, use the CUDA build to recompute predictions or train.
